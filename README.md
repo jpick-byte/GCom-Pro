@@ -26,6 +26,30 @@ Explore delivery, budget, and capacity across eight fictional industries. The da
 
 [Open the Executive Operations Dashboard](https://executive-dashboard.site/operations)
 
+## Project Management Systems
+
+### Asana · Website launch
+
+I built the Asana board and automations for a client’s website launch. The campaign could only go out once the copy was approved and the site could take bookings. I tested all 18 Stripe checkout options before launch.
+
+[**▶ Watch the 51-second Asana walkthrough**](https://stacktr.ee/p/fMsxF6t6QkjeMa7fDzFXfU/#walkthrough) · [Download the captioned MP4](https://github.com/jpick-byte/GCom-Pro/raw/refs/heads/main/project-management/asana-walkthrough.mp4)
+
+<a href="https://stacktr.ee/p/fMsxF6t6QkjeMa7fDzFXfU/#walkthrough"><img src="./project-management/asana-launch.jpg" alt="Watch the Asana walkthrough. Four checks must clear before launch approval releases the campaign and website." width="520"></a>
+
+*The demo expands the client workflow to 48 tasks across six teams, using sample roles and dates.*
+
+### ClickUp · Internal operations and client delivery
+
+I managed internal and client-facing projects in ClickUp. During technology transitions, I linked vendor deliverables to project milestones so teams could see who owned the next step and what a delay would affect.
+
+[View a sample ClickUp workflow](./project-management/clickup-workflow.md) · A missed service visit and a $1,250 change request at a fictional HOA
+
+### monday.com · Executive reporting
+
+I connected monday.com boards to an executive dashboard that flags blocked or overdue work and compares budgets with actual spending. Select **Source Data** to see the tasks behind the numbers.
+
+[Explore the dashboard with sample data](https://executive-dashboard.site/operations)
+
 ## Creative Work
 
 ### JenniferPick.com
