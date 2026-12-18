@@ -28,6 +28,14 @@ Explore delivery, budget, and capacity across eight fictional industries. The da
 
 ## Creative Work
 
+### JenniferPick.com
+
+I designed a custom website where the lights of a Victorian house guide visitors to my books, art, and music.
+
+<a href="./JenniferPick.com/"><img src="./JenniferPick.com/images/house.jpg" alt="See how the illuminated windows of JenniferPick.com work as a menu" width="460"></a>
+
+[View the design walkthrough](./JenniferPick.com/) · [Visit JenniferPick.com](https://jenniferpick.com/)
+
 ### Website Design & Brand Systems
 
 The GCom Pro Design Studio pairs thirteen fictional business websites with style guides for typography, color, imagery, and voice. Solara House uses a colorful hospitality identity. Mara Vale uses a spare gallery layout that puts the artwork first.
