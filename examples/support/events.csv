@@ -1,0 +1,65 @@
+ticket_id,subject,event_time_et,event_type,visibility,group_after_event,reply_owner_after_event,ticket_status,next_reply_from,promised_reply_by_et,message_or_event
+4187,Missing account credit,2026-11-16T08:55:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,Our statement still shows the setup fee. Could you check the credit?
+4187,Missing account credit,2026-11-16T09:12:00-05:00,Agent reply,Public,Support,Support Specialist,Open,Team,2026-11-16T15:00:00-05:00,I’ll confirm the credit by 3 p.m. today.
+4187,Missing account credit,2026-11-16T10:40:00-05:00,Group handoff,Internal,Account Services,Account Specialist,Open,Team,,Account Services will check the adjustment request.
+4187,Missing account credit,2026-11-16T14:05:00-05:00,Group handoff,Internal,Billing,,Open,Team,,Billing received the case for ledger review. No individual was assigned.
+4187,Missing account credit,2026-11-16T16:20:00-05:00,Customer follow-up,Public,Billing,,Open,Team,,Has the credit posted?
+4187,Missing account credit,2026-11-16T17:42:00-05:00,Customer follow-up,Public,Billing,,Open,Team,,I still don’t see it on the statement. Who can confirm?
+4188,Statement copy,2026-11-16T08:00:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,Send a copy of last month’s statement.
+4188,Statement copy,2026-11-16T08:32:00-05:00,Agent reply,Public,Billing,Billing Specialist,Solved,None,,I sent the statement to your billing inbox.
+4189,Workspace invitation,2026-11-16T08:17:00-05:00,Customer request,Public,Provisioning,Provisioning Specialist,Open,Team,,The workspace invitation has expired.
+4189,Workspace invitation,2026-11-16T08:37:00-05:00,Agent reply,Public,Provisioning,Provisioning Specialist,Pending,Customer,,Please confirm which address should receive the invite.
+4190,Reset link still failing,2026-11-16T08:25:00-05:00,Customer request,Public,Identity,Identity Specialist,Open,Team,,The password reset link expires as soon as I open it.
+4190,Reset link still failing,2026-11-16T09:25:00-05:00,Agent reply,Public,Identity,Identity Specialist,Open,Team,2026-11-16T12:00:00-05:00,I’ll test the link and send an update by noon.
+4190,Reset link still failing,2026-11-16T12:40:00-05:00,Customer follow-up,Public,Identity,Identity Specialist,Open,Team,,Did the replacement link go out?
+4190,Reset link still failing,2026-11-16T13:05:00-05:00,Internal note,Internal,Identity,Identity Specialist,Open,Team,,The identity team is reproducing the issue.
+4190,Reset link still failing,2026-11-16T15:35:00-05:00,Customer follow-up,Public,Identity,Identity Specialist,Open,Team,,I’m still locked out. Can someone update me?
+4191,Report date range,2026-11-16T08:34:00-05:00,Customer request,Public,Data Support,Data Specialist,Open,Team,,The report shows an unexpected date range.
+4191,Report date range,2026-11-16T08:54:00-05:00,Agent reply,Public,Data Support,Data Specialist,Open,Team,,I’ll check the filter with the reporting team.
+4192,Invoice address change,2026-11-16T08:51:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,Please update the bill-to address.
+4192,Invoice address change,2026-11-16T09:11:00-05:00,Agent reply,Public,Billing,Billing Specialist,Pending,Customer,,Could you send the new address and postal code?
+4193,Mobile sign-in,2026-11-16T09:08:00-05:00,Customer request,Public,Identity,Identity Specialist,Open,Team,,The mobile app keeps returning to sign-in.
+4193,Mobile sign-in,2026-11-16T09:31:00-05:00,Agent reply,Public,Identity,Identity Specialist,Open,Team,2026-11-17T14:00:00-05:00,I’m checking which app version is affected. I’ll update you by 2 p.m. tomorrow.
+4194,Export column names,2026-11-16T09:25:00-05:00,Customer request,Public,Data Support,Data Specialist,Open,Team,,Can we change the column headings in our export?
+4194,Export column names,2026-11-16T09:57:00-05:00,Agent reply,Public,Data Support,Data Specialist,Solved,None,,The saved template now uses your column names.
+4195,Duplicate invoice,2026-11-16T09:35:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,We received two invoices for the same service period.
+4195,Duplicate invoice,2026-11-16T10:30:00-05:00,Agent reply,Public,Billing,Billing Specialist,Open,Team,2026-11-16T16:00:00-05:00,I’ll compare both invoices and reply by 4 p.m.
+4195,Duplicate invoice,2026-11-16T14:10:00-05:00,Internal note,Internal,Billing,Billing Specialist,Open,Team,,The two invoice references have been located.
+4196,Receipt download,2026-11-16T09:42:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,The receipt download opens an empty page.
+4196,Receipt download,2026-11-16T09:57:00-05:00,Agent reply,Public,Billing,Billing Specialist,Open,Team,,I’ll check the receipt and send an update.
+4196,Receipt download,2026-11-16T11:37:00-05:00,Customer follow-up,Public,Billing,Billing Specialist,Open,Team,,Is there a working copy?
+4196,Receipt download,2026-11-16T12:32:00-05:00,Customer follow-up,Public,Billing,Billing Specialist,Open,Team,,Could you send it before our review?
+4196,Receipt download,2026-11-16T12:47:00-05:00,Agent reply,Public,Billing,Billing Specialist,Pending,Customer,,I sent a working copy of the receipt. Please check that it opens.
+4197,Invite permissions,2026-11-16T09:59:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,Can our new administrator invite teammates?
+4197,Invite permissions,2026-11-16T10:08:00-05:00,Group handoff,Internal,Provisioning,Provisioning Specialist,Open,Team,,The destination group accepted the case and assigned its specialist.
+4197,Invite permissions,2026-11-16T10:19:00-05:00,Agent reply,Public,Provisioning,Provisioning Specialist,Open,Team,,I have the permissions request and I’m reviewing it.
+4198,Notification preferences,2026-11-16T10:16:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,How do I adjust digest notifications?
+4198,Notification preferences,2026-11-16T10:48:00-05:00,Agent reply,Public,Support,Support Specialist,Solved,None,,Your daily digest preference is enabled.
+4199,Contract contact,2026-11-16T10:33:00-05:00,Customer request,Public,Account Services,Account Specialist,Open,Team,,Please change our contract contact.
+4199,Contract contact,2026-11-16T10:53:00-05:00,Agent reply,Public,Account Services,Account Specialist,Pending,Customer,,Could you confirm the authorized replacement contact?
+4200,Scheduled report time,2026-11-16T10:50:00-05:00,Customer request,Public,Data Support,Data Specialist,Open,Team,,Our weekly report ran at the wrong time.
+4200,Scheduled report time,2026-11-16T11:13:00-05:00,Agent reply,Public,Data Support,Data Specialist,Open,Team,2026-11-17T14:00:00-05:00,I’ll verify the time zone in the scheduler. I’ll update you by 2 p.m. tomorrow.
+4201,Export still processing,2026-11-16T10:00:00-05:00,Customer request,Public,Data Support,Data Specialist,Open,Team,,Yesterday’s export is still processing.
+4201,Export still processing,2026-11-16T10:28:00-05:00,Agent reply,Public,Data Support,Data Specialist,Open,Team,,I’m checking the export service.
+4201,Export still processing,2026-11-16T13:35:00-05:00,Customer follow-up,Public,Data Support,Data Specialist,Open,Team,,Is the export ready?
+4201,Export still processing,2026-11-16T17:05:00-05:00,Customer follow-up,Public,Data Support,Data Specialist,Open,Team,,We still need the file for reporting. Any update?
+4202,Single sign-on email,2026-11-16T11:07:00-05:00,Customer request,Public,Identity,Identity Specialist,Open,Team,,Our new sign-in email is not recognized.
+4202,Single sign-on email,2026-11-16T11:39:00-05:00,Agent reply,Public,Identity,Identity Specialist,Solved,None,,Your new email is active for sign-in.
+4203,Billing cycle question,2026-11-16T11:24:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,When does our new billing cycle start?
+4203,Billing cycle question,2026-11-16T11:36:00-05:00,Agent reply,Public,Billing,Billing Specialist,Open,Team,,I’m verifying the effective date for your plan.
+4203,Billing cycle question,2026-11-16T13:02:00-05:00,Customer follow-up,Public,Billing,Billing Specialist,Open,Team,,Could you let me know when you have the date?
+4204,Workspace role,2026-11-16T11:41:00-05:00,Customer request,Public,Provisioning,Provisioning Specialist,Open,Team,,A teammate cannot edit workspace settings.
+4204,Workspace role,2026-11-16T12:01:00-05:00,Agent reply,Public,Provisioning,Provisioning Specialist,Pending,Customer,,Could you share which workspace role they currently have?
+4205,Integration status,2026-11-16T11:58:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,The integration panel is showing a stale status.
+4205,Integration status,2026-11-16T12:18:00-05:00,Agent reply,Public,Support,Support Specialist,Open,Team,,I’m checking the most recent connection record.
+4206,Additional seat missing,2026-11-16T15:30:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,"We bought a seat, but it hasn’t appeared in the workspace."
+4206,Additional seat missing,2026-11-16T15:43:00-05:00,Agent reply,Public,Support,Support Specialist,Open,Team,,I’ll ask our provisioning team to check the seat.
+4206,Additional seat missing,2026-11-16T16:10:00-05:00,Group handoff,Internal,Provisioning,,Open,Team,,Provisioning received the seat request. No individual was assigned.
+4207,Dashboard labels,2026-11-16T12:15:00-05:00,Customer request,Public,Data Support,Data Specialist,Open,Team,,Can the dashboard labels match our saved report?
+4207,Dashboard labels,2026-11-16T12:47:00-05:00,Agent reply,Public,Data Support,Data Specialist,Solved,None,,The dashboard labels now match the report.
+4208,Approval contact,2026-11-16T12:32:00-05:00,Customer request,Public,Support,Support Specialist,Open,Team,,Who is listed as our approval contact?
+4208,Approval contact,2026-11-16T12:41:00-05:00,Group handoff,Internal,Account Services,Account Specialist,Open,Team,,The destination group accepted the case and assigned its specialist.
+4208,Approval contact,2026-11-16T12:52:00-05:00,Agent reply,Public,Account Services,Account Specialist,Open,Team,,I’m verifying the current contact record.
+4209,MFA device change,2026-11-16T12:49:00-05:00,Customer request,Public,Identity,Identity Specialist,Open,Team,,I need to replace my authentication device.
+4209,MFA device change,2026-11-16T13:09:00-05:00,Agent reply,Public,Identity,Identity Specialist,Pending,Customer,,Please confirm when you are available to verify the new device.
+4210,Receipt currency,2026-11-16T22:48:00-05:00,Customer request,Public,Billing,Billing Specialist,Open,Team,,Can our next receipt show the billing currency?

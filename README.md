@@ -1,10 +1,39 @@
-# AI Automations & Digital Design
+# Jennifer Pick
 
-**Founder, GCom Pro · Operations Consulting, AI Integration, and Creative Delivery**
+**AI Implementation & Business Operations Architect**
 
-I help growing teams automate repeatable work, see what needs attention, and build digital experiences their customers can use. My work spans process design, AI agents, integrations, dashboards, and branded websites.
+I build AI tools and workflows for the teams I’ve led in customer success, support and operations. On one nine-module software platform, I cut the time it took customers to put the product to work from over nine months to eight weeks.
 
-## AI Automations
+[Portfolio](https://portfolio.jenniferpick.com/) · [Case studies](https://portfolio.jenniferpick.com/case-studies) · [Interactive demos](https://portfolio.jenniferpick.com/automation) · [Code and tests](./examples/)
+
+## Featured Projects
+
+| Project | What you can try |
+| --- | --- |
+| **[Zendesk Nightly Ticket Audit](./examples/support/)** | Follow a missing credit through two handoffs. See why five of 24 sample tickets need a manager’s attention. |
+| **[Operating Clarity](./examples/clarity/)** | Give an AI recommendation three records, then remove them. See when the report should leave a number blank. |
+| **[AI Agent Orchestration](./examples/orchestration/)** | Lose a confirmation after approval. See how the service desk records one task across two attempts. |
+
+The [eight Python examples](./examples/) use fictional data. [View the sample results](./examples/results.md) or run them locally without an API key.
+
+## Customer Operations
+
+- **Customer onboarding.** I standardized the handoff from sales, gave each implementation milestone an owner and built a library of 200+ training videos.
+- **Support team training.** I shortened onboarding from 9–12 months to about three weeks of training and one week of shadowing. Daily ticket reviews showed managers where each person needed coaching.
+
+[Read both case studies and client recommendations](https://portfolio.jenniferpick.com/case-studies)
+
+## More Working Examples
+
+| Workflow | Decision the example makes |
+| --- | --- |
+| [Executive scheduling](./examples/README.md#executive-scheduling) | Fit a meeting around existing commitments and protect time between appointments. |
+| [CRM lead routing](./examples/README.md#crm-lead-routing) | Keep the current account owner, filter duplicate inquiries and hold follow-up when permission is missing. |
+| [Website release review](./examples/README.md#website-release-review) | Catch a broken booking link and a missing phone confirmation before launch. |
+| [Customer onboarding](./examples/README.md#customer-onboarding) | Show which milestones can run together and who owns each one. |
+| [Interactive brand studio](./examples/README.md#interactive-brand-studio) | Change a design choice while preserving the approved brief. |
+
+## AI Workflows and Executive Dashboards
 
 ### AI Agent Workflows
 
@@ -22,13 +51,13 @@ flowchart LR
 
 ### Executive Operations Dashboard
 
-Explore delivery, budget, and capacity across eight fictional industries. The dashboard shows where projects are slipping and which records need attention. The demo uses fictional data, including records from an isolated Monday.com workspace.
+Explore delivery, budget, and capacity across eight fictional industries. The dashboard shows where projects are slipping and which records need attention. The demo uses fictional data, including records from an isolated monday.com workspace.
 
 [Open the Executive Operations Dashboard](https://executive-dashboard.site/operations)
 
 ## Project Management Systems
 
-### Asana · Website launch
+### Asana · Website Launch
 
 I built the Asana board and automations for a client’s website launch. The campaign could only go out once the copy was approved and the site could take bookings. I tested all 18 Stripe checkout options before launch.
 
@@ -38,13 +67,13 @@ I built the Asana board and automations for a client’s website launch. The cam
 
 *The demo expands the client workflow to 48 tasks across six teams, using sample roles and dates.*
 
-### ClickUp · Internal operations and client delivery
+### ClickUp · Internal Operations and Client Delivery
 
 I managed internal and client-facing projects in ClickUp. During technology transitions, I linked vendor deliverables to project milestones so teams could see who owned the next step and what a delay would affect.
 
 [View a sample ClickUp workflow](./project-management/clickup-workflow.md) · A missed service visit and a $1,250 change request at a fictional HOA
 
-### monday.com · Executive reporting
+### monday.com · Executive Reporting
 
 I connected monday.com boards to an executive dashboard that flags blocked or overdue work and compares budgets with actual spending. Select **Source Data** to see the tasks behind the numbers.
 
@@ -73,10 +102,10 @@ The GCom Pro Design Studio pairs thirteen fictional business websites with style
 
 ### Interactive Web Experiences
 
-Kaincana brings together original content and interactive tools. [Pull a Card](https://kaincana.com/pull-a-card/) lets visitors choose and reveal a one-, two-, or three-card spread. [Lunar Sanctuary](https://kaincana.com/lunar-sanctuary/) pairs a filterable lunar calendar with date-specific editorial content.
+Kaincana brings together original content and interactive tools. [Pull a Card](https://kaincana.com/pull-a-card/) lets visitors choose and reveal a one-, two-, or three-card spread. [Lunar Sanctuary](https://kaincana.com/lunar-sanctuary/daily-spells/#moon-calendar) pairs a filterable lunar calendar with date-specific editorial content.
 
 ## Work With Me
 
-I work with Monday.com, Make, Temporal, and APIs to connect tools and define what should happen at each handoff. I also design the dashboards and customer-facing interfaces people use to take the next step.
+I work with Zendesk, Asana, ClickUp, monday.com, Make, Temporal and APIs to connect the systems teams already use. I also design the dashboards, training and customer experiences that make those systems useful.
 
-If you found this through Upwork, send me the workflow you want to improve or the site you want to build in **Upwork Messages**.
+If you found me through Upwork, please keep our conversation in **Upwork Messages**.
